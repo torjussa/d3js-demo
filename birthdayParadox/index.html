@@ -21,6 +21,24 @@
         at minst to av dem har samme bursdag? Med 365 dager i året, skulle man
         vel tro at det er en del folk? Eller?
       </p>
+      <div style="margin: 20px 0">
+        <label for="speedSlider" style="display: block; margin-bottom: 10px">
+          Hastighet
+        </label>
+        <div style="display: flex; align-items: center; gap: 10px">
+          <span>saktere</span>
+          <input
+            type="range"
+            id="speedSlider"
+            min="50"
+            max="500"
+            value="250"
+            step="10"
+            style="width: 300px"
+          />
+          <span>raskere</span>
+        </div>
+      </div>
     </div>
 
     <script src="https://d3js.org/d3.v7.min.js"></script>
